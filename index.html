@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6f8">
+<meta name="description" content="Financial comparison of SRF, Navin Fluorine and Gujarat Fluorochemicals.">
+<title>Financial comparison</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+ <header class="header"><div><h1>Financial comparison</h1><p>SRF, Navin Fluorine and Gujarat Fluorochemicals</p></div>
+ <div class="header-right"><div class="report-date"><span>Reporting period</span><strong id="heroDate">Q2 FY2027</strong><small id="dateRange">July – September 2026</small></div><button id="exportBtn" class="button outline">Export CSV</button></div></header>
+ <section class="filters" aria-label="Financial filters">
+ <div class="filter search-filter"><label for="search">Search year or quarter</label><form id="searchForm"><input id="search" placeholder="e.g. 2026 Q1 or 2026" autocomplete="off"><button class="button primary" type="submit">View</button></form><div id="searchError" role="status"></div></div>
+ <div class="filter"><label for="year">Financial year</label><select id="year"></select></div>
+ <div class="filter"><label for="period">Period</label><select id="period"><option value="FY">Full year</option><option value="Q1">Q1 · Apr–Jun</option><option value="Q2">Q2 · Jul–Sep</option><option value="Q3">Q3 · Oct–Dec</option><option value="Q4">Q4 · Jan–Mar</option><option value="H1">H1 · Apr–Sep</option></select></div>
+ </section>
+ <div class="company-row"><div class="company-controls"><span>Companies</span><div id="companyToggles"></div></div><span class="units">₹ crore unless indicated · Consolidated</span></div>
+ <section aria-labelledby="summary-heading"><div class="section-title"><h2 id="summary-heading">Financial highlights</h2><span id="highlightPeriod"></span></div><div class="highlights" id="highlights"><p>Loading financial results…</p></div></section>
+ <section aria-labelledby="trend-heading"><div class="section-title trend-title"><h2 id="trend-heading">Financial trends</h2><span id="trendPeriod"></span></div><div class="charts" id="charts"></div><p id="periodAlert" class="period-alert" role="status"></p></section>
+</main>
+<script src="data.js"></script><script src="supplement.js"></script><script src="app.js"></script>
+</body>
+</html>
